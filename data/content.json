@@ -18,8 +18,8 @@
       "bytes": 0,
       "demo": true,
       "revision": 1,
-      "createdAt": "2026-11-07T02:02:04.451Z",
-      "updatedAt": "2026-11-07T02:02:04.451Z"
+      "createdAt": "2026-11-07T09:29:39.259Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z"
     },
     {
       "id": "sample-1",
@@ -39,8 +39,8 @@
       "bytes": 0,
       "demo": true,
       "revision": 1,
-      "createdAt": "2026-11-07T02:02:04.451Z",
-      "updatedAt": "2026-11-07T02:02:04.451Z"
+      "createdAt": "2026-11-07T09:29:39.259Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z"
     },
     {
       "id": "sample-2",
@@ -60,8 +60,8 @@
       "bytes": 0,
       "demo": true,
       "revision": 1,
-      "createdAt": "2026-11-07T02:02:04.451Z",
-      "updatedAt": "2026-11-07T02:02:04.451Z"
+      "createdAt": "2026-11-07T09:29:39.259Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z"
     },
     {
       "id": "sample-3",
@@ -81,8 +81,8 @@
       "bytes": 0,
       "demo": true,
       "revision": 1,
-      "createdAt": "2026-11-07T02:02:04.451Z",
-      "updatedAt": "2026-11-07T02:02:04.451Z"
+      "createdAt": "2026-11-07T09:29:39.259Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z"
     },
     {
       "id": "sample-4",
@@ -102,8 +102,8 @@
       "bytes": 0,
       "demo": true,
       "revision": 1,
-      "createdAt": "2026-11-07T02:02:04.451Z",
-      "updatedAt": "2026-11-07T02:02:04.451Z"
+      "createdAt": "2026-11-07T09:29:39.259Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z"
     }
   ],
   "collections": [
@@ -117,7 +117,7 @@
       "status": "published",
       "location": "",
       "position": 0,
-      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z",
       "photoIds": [
         "sample-0"
       ]
@@ -132,7 +132,7 @@
       "status": "published",
       "location": "",
       "position": 1,
-      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z",
       "photoIds": [
         "sample-1"
       ]
@@ -147,7 +147,7 @@
       "status": "published",
       "location": "",
       "position": 2,
-      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T09:29:39.259Z",
       "photoIds": [
         "sample-2"
       ]

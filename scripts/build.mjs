@@ -1,9 +1,22 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { defaults } from '../server/store.mjs';
-
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+const defaults = {
+  name: 'Metechq', location: '', email: '', phone: '', whatsapp: '', instagram: '', owner: 'Metechq',
+  introduction: 'Welcome to Metechq. We develop high-performance websites and portfolios for photographers, creative studios, ecommerce brands, and modern businesses. Our focus is simple: clean modern aesthetics, lightning-fast performance, and thoughtful digital experiences tailored to your audience.',
+  heroTitle: 'Every frame\nbegins with\na story.',
+  heroSubtitle: 'Website and portfolio for photographers and creative studios. Thoughtfully designed. Beautifully remembered.',
+  heroPhotoId: '', aboutPhotoId: '', storyPhotoId: '',
+  privacy: 'We use the details you submit only to respond to your enquiry and discuss your shoot. Contact the studio to request removal of your information.',
+  faqs: [
+    {question:'How do we enquire about a shoot?',answer:'Share your shoot type, preferred date and location using the enquiry form. Metechq can then discuss the brief, availability and next steps with you. An enquiry does not confirm a booking.'},
+    {question:'Can the shoot be tailored to us?',answer:'Tell us about the moments, people and details that matter to you. Coverage, locations and the style of your session can be discussed before you confirm the brief.'},
+    {question:'How do pricing and delivery work?',answer:'Request a quote for your specific shoot. Confirm the coverage, edited photograph selection, delivery format, timeline and payment terms with the studio before booking.'},
+    {question:'Are the photographs on this demo the studio’s work?',answer:'Photographs marked Demo are generated examples used to present the website design. They will be replaced with Metechq’s selected portfolio before the public launch.'},
+  ],
+};
 
 const categories = [
   { id: 'category-0', name: 'Weddings', position: 0 },
