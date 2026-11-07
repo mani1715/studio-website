@@ -1,0 +1,15 @@
+node_modules/
+data/*.sqlite*
+data/uploads/
+data/*.lock
+data/smoke/
+data/qa-only/
+data/refine-qa/
+data/refine-qa*
+.env
+.vercel/
+backups/
+*.log
+verification/admin-live/
+client-demo/
+

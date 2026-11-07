@@ -1,0 +1,217 @@
+{
+  "photos": [
+    {
+      "id": "sample-0",
+      "title": "A quiet kind of forever",
+      "alt": "Adult Indian wedding couple in a sunlit garden",
+      "categoryId": "category-0",
+      "category": "Weddings",
+      "status": "published",
+      "featured": true,
+      "position": 0,
+      "focalX": 50,
+      "focalY": 50,
+      "url": "assets/wedding.jpg",
+      "thumb": "assets/wedding.jpg",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 0,
+      "demo": true,
+      "revision": 1,
+      "createdAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T02:02:04.451Z"
+    },
+    {
+      "id": "sample-1",
+      "title": "The space between",
+      "alt": "A couple sharing a quiet moment outdoors",
+      "categoryId": "category-1",
+      "category": "Pre-weddings",
+      "status": "published",
+      "featured": true,
+      "position": 1,
+      "focalX": 50,
+      "focalY": 50,
+      "url": "assets/prewedding.jpg",
+      "thumb": "assets/prewedding.jpg",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 0,
+      "demo": true,
+      "revision": 1,
+      "createdAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T02:02:04.451Z"
+    },
+    {
+      "id": "sample-2",
+      "title": "In her own light",
+      "alt": "Portrait in soft natural light",
+      "categoryId": "category-2",
+      "category": "Portraits",
+      "status": "published",
+      "featured": true,
+      "position": 2,
+      "focalX": 50,
+      "focalY": 50,
+      "url": "assets/portrait.jpg",
+      "thumb": "assets/portrait.jpg",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 0,
+      "demo": true,
+      "revision": 1,
+      "createdAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T02:02:04.451Z"
+    },
+    {
+      "id": "sample-3",
+      "title": "An evening together",
+      "alt": "An atmospheric evening celebration",
+      "categoryId": "category-3",
+      "category": "Events",
+      "status": "published",
+      "featured": true,
+      "position": 3,
+      "focalX": 50,
+      "focalY": 50,
+      "url": "assets/event.jpg",
+      "thumb": "assets/event.jpg",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 0,
+      "demo": true,
+      "revision": 1,
+      "createdAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T02:02:04.451Z"
+    },
+    {
+      "id": "sample-4",
+      "title": "Objects of intention",
+      "alt": "Product still life in carefully arranged light",
+      "categoryId": "category-4",
+      "category": "Products",
+      "status": "published",
+      "featured": true,
+      "position": 4,
+      "focalX": 50,
+      "focalY": 50,
+      "url": "assets/product.jpg",
+      "thumb": "assets/product.jpg",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 0,
+      "demo": true,
+      "revision": 1,
+      "createdAt": "2026-11-07T02:02:04.451Z",
+      "updatedAt": "2026-11-07T02:02:04.451Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "collection-0",
+      "title": "A quiet kind of forever",
+      "description": "An illustrative story using generated demonstration photography.",
+      "categoryId": "category-0",
+      "category": "Weddings",
+      "coverId": "sample-0",
+      "status": "published",
+      "location": "",
+      "position": 0,
+      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "photoIds": [
+        "sample-0"
+      ]
+    },
+    {
+      "id": "collection-1",
+      "title": "The space between",
+      "description": "An illustrative story using generated demonstration photography.",
+      "categoryId": "category-1",
+      "category": "Pre-weddings",
+      "coverId": "sample-1",
+      "status": "published",
+      "location": "",
+      "position": 1,
+      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "photoIds": [
+        "sample-1"
+      ]
+    },
+    {
+      "id": "collection-2",
+      "title": "In her own light",
+      "description": "An illustrative story using generated demonstration photography.",
+      "categoryId": "category-2",
+      "category": "Portraits",
+      "coverId": "sample-2",
+      "status": "published",
+      "location": "",
+      "position": 2,
+      "updatedAt": "2026-11-07T02:02:04.451Z",
+      "photoIds": [
+        "sample-2"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "category-0",
+      "name": "Weddings",
+      "position": 0
+    },
+    {
+      "id": "category-1",
+      "name": "Pre-weddings",
+      "position": 1
+    },
+    {
+      "id": "category-2",
+      "name": "Portraits",
+      "position": 2
+    },
+    {
+      "id": "category-3",
+      "name": "Events",
+      "position": 3
+    },
+    {
+      "id": "category-4",
+      "name": "Products",
+      "position": 4
+    }
+  ],
+  "settings": {
+    "name": "Metechq",
+    "location": "",
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "owner": "Metechq",
+    "introduction": "Welcome to Metechq. We develop high-performance websites and portfolios for photographers, creative studios, ecommerce brands, and modern businesses. Our focus is simple: clean modern aesthetics, lightning-fast performance, and thoughtful digital experiences tailored to your audience.",
+    "heroTitle": "Every frame\nbegins with\na story.",
+    "heroSubtitle": "Website and portfolio for photographers and creative studios. Thoughtfully designed. Beautifully remembered.",
+    "heroPhotoId": "sample-0",
+    "aboutPhotoId": "",
+    "storyPhotoId": "",
+    "privacy": "We use the details you submit only to respond to your enquiry and discuss your shoot. Contact the studio to request removal of your information.",
+    "faqs": [
+      {
+        "question": "How do we enquire about a shoot?",
+        "answer": "Share your shoot type, preferred date and location using the enquiry form. Metechq can then discuss the brief, availability and next steps with you. An enquiry does not confirm a booking."
+      },
+      {
+        "question": "Can the shoot be tailored to us?",
+        "answer": "Tell us about the moments, people and details that matter to you. Coverage, locations and the style of your session can be discussed before you confirm the brief."
+      },
+      {
+        "question": "How do pricing and delivery work?",
+        "answer": "Request a quote for your specific shoot. Confirm the coverage, edited photograph selection, delivery format, timeline and payment terms with the studio before booking."
+      },
+      {
+        "question": "Are the photographs on this demo the studio’s work?",
+        "answer": "Photographs marked Demo are generated examples used to present the website design. They will be replaced with Metechq’s selected portfolio before the public launch."
+      }
+    ]
+  }
+}

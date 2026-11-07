@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "reference": "camera.jpg",
+  "assets": {
+    "rear-camera": "Use case: product-mockup. Asset type: photography website cinematic camera sequence still. Reference image shows the generic unbranded black mirrorless camera design and studio lighting to preserve. Create a matching rear view of this camera viewed perfectly straight-on from directly behind, camera centered occupying 80 percent of frame width, with large plain black rectangular LCD monitor centered on rear body below eyepiece. The LCD is a clean dark blank flat surface suitable for website photo overlay; keep all four corners visible. Generic unbranded textured grip, natural rear dials, physical buttons. Matte charcoal seamless backdrop and surface, soft light from upper left. Preserve style and materials of reference. Landscape 3:2. No text, brand names, logos, watermark.",
+    "lens": "Use case: product-mockup. Asset type: photography website lens transition macro image. Reference is generic camera whose lens design and studio light should match. Extreme macro close-up looking directly and concentrically into lens glass. Circular lens fills frame and is centered precisely, finely ribbed black lens barrel, deep dark lens glass, restrained green and amber coating reflections, realistic sophisticated optical elements, near-black edges, soft left studio lighting. Landscape 3:2. No text, brand, numbers or watermark."
+  },
+  "sources": {
+    "rear-camera": "exec-3f8f44ac-2dfb-48a2-8011-14aeec8cbc0b.png",
+    "lens": "exec-af08fbf7-7079-4586-8624-92434d43a3cb.png"
+  }
+}

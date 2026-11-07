@@ -1,0 +1,37 @@
+services:
+  studio:
+    build: .
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 4174
+      APP_ORIGIN: https://${STUDIO_DOMAIN:?Set STUDIO_DOMAIN in .env}
+      DATA_DIR: /app/data
+      MAX_STORAGE_MB: ${MAX_STORAGE_MB:-5120}
+      TRUST_PROXY: 1
+    volumes:
+      - studio-data:/app/data
+      - studio-backups:/app/backups
+    expose:
+      - 4174
+    stop_grace_period: 70s
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      STUDIO_DOMAIN: ${STUDIO_DOMAIN:?Set STUDIO_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - studio
+volumes:
+  studio-data:
+  studio-backups:
+  caddy-data:
+  caddy-config:

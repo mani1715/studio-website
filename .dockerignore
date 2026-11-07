@@ -1,0 +1,11 @@
+node_modules
+data
+backups
+verification
+.env
+.git
+*.zip
+*.log
+scripts/qa-preview.mjs
+client-demo
+demo

@@ -1,0 +1,18 @@
+{
+  "name": "metechq",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Photography portfolio and studio website for Metechq",
+  "engines": { "node": ">=20.0.0" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node --watch server/index.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "backup": "node scripts/backup.mjs",
+    "reset-admin": "node scripts/reset-admin.mjs",
+    "demo": "node scripts/build-demo.mjs"
+  },
+  "dependencies": { "sharp": "^0.35.5" }
+}
