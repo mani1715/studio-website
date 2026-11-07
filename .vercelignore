@@ -1,0 +1,9 @@
+Dockerfile
+compose.yaml
+Caddyfile
+server/
+tests/
+verification/
+backups/
+data/*.sqlite*
+data/uploads/

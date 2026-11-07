@@ -13,3 +13,6 @@ backups/
 verification/admin-live/
 client-demo/
 
+
+.vercel
+.env*
