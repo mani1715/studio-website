@@ -35,3 +35,11 @@
 .collection-header nav,.site-header nav,.menu-toggle,.text-link,.filters button,.save-design{font-size:.875rem}
 @media(max-width:760px){.wordmark span{display:none}.site-header{height:80px}.site-header nav{top:79px}.maison-title h1{font-size:clamp(4.2rem,17vw,4.8rem)}.hero-foot{align-items:flex-start}.hero-foot .text-link{white-space:normal;max-width:12ch}.collection-hero h1{font-size:clamp(2.9rem,10.5vw,5rem)}.collective-gallery a>span{font-size:.75rem;line-height:1.35}.muse-collage a>span{font-size:.75rem}.presence-caption,.terrain-caption{font-size:.75rem}.spectrum-caption{font-size:1rem}.footer-bottom{font-size:.75rem}.hero-note{font-size:.75rem}.collection-art span{font-size:.75rem;line-height:1.4}.collection-art{margin-bottom:30px}.collection-header .atelier-logo span{font-size:.6rem}.wordmark{font-size:2rem!important}}
 @media(max-width:420px){.section-heading{display:block}.section-heading .text-link{margin-top:20px;white-space:normal}.next-story>a{grid-template-columns:1fr;gap:25px}.next-story h2{max-width:none;font-size:2.5rem}.next-story img{aspect-ratio:16/10;max-height:240px}.cta-section h2{font-size:clamp(2.3rem,10.5vw,3rem);overflow-wrap:break-word}.round-link{right:8px}.spectrum-title h1{font-size:17vw}}
+
+.design-cover-metechq img,.design-cover-astra img{inset:0;width:100%;height:100%;opacity:.72;object-fit:cover}
+.design-cover-metechq:after,.design-cover-astra:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#08090999,transparent 75%);pointer-events:none}
+.design-cover-metechq .cover-name,.design-cover-astra .cover-name,.design-cover-creative-nest .cover-name{position:relative;z-index:1;font-size:clamp(30px,4.5vw,76px)}
+.design-cover-astra .cover-name{font-family:Manrope,sans-serif;letter-spacing:.07em}
+.design-cover-metechq .cover-caption,.design-cover-astra .cover-caption{z-index:1}
+.design-cover-creative-nest img{width:70%;height:76%;object-fit:cover}
+.design-cover-creative-nest .cover-name{font-style:italic}
