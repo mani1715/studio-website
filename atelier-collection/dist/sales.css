@@ -61,3 +61,5 @@ body :is(a,button,input,textarea,select):focus-visible{outline:3px solid #bc751e
 .collection-art>a:first-child span{font-size:10px}
 @media(max-width:900px){.collection .collection-hero h1{font-size:clamp(30px,9.2vw,67px)}.collection .collection-art>a:first-child span{font-size:9px;line-height:1.35}}
 @media(max-width:420px){.collection .collection-hero h1{font-size:9vw}.collection .collection-art>a:first-child span{margin-left:36%}.quote-panel>small{font-size:10px;letter-spacing:0}}
+
+.atelier-logo small{display:block;font:600 .55rem/1.4 var(--sans);letter-spacing:.24em;margin-top:5px;white-space:nowrap}
