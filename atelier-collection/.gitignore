@@ -1,0 +1,7 @@
+contact-*.jpg
+*.tar.gz
+node_modules/
+qa/
+
+studio-data/
+dist/uploads/

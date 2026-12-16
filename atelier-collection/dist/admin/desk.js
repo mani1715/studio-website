@@ -1,0 +1,23 @@
+const encodeText=esc;
+async function deskCall(action,data,raw=false){
+ const r=await fetch('/desk/'+current.id+'/'+action,data===undefined?{}:{method:'POST',headers:{'X-Atelier':'1'},body:raw?data:JSON.stringify(data)});
+ const j=await r.json();if(!r.ok)throw Error(j.error||'Please sign in again');return j
+}
+async function manage(){
+ const studio=current.id,host=$('#editor');host.innerHTML='<p>Opening the studio desk…</p>';
+ try{
+ const d=await deskCall('dashboard');if(current.id!==studio||section!=='Studio desk')return;
+ const safe=encodeText;
+ host.innerHTML='<h2>Studio desk</h2><div class="metrics"><div>'+d.views+'<small>Page views</small></div><div>'+d.requests.filter(x=>x.state==='New').length+'<small>New requests</small></div><div>'+d.requests.filter(x=>x.state==='Confirmed').length+'<small>Confirmed</small></div><div>'+d.galleries.length+'<small>Private galleries</small></div></div><p>Desk changes are saved immediately. '+(d.emailReady?'Email provider configured.':'Email delivery is off. Requests are stored in this inbox.')+'</p>';
+ const inbox=card('Enquiries, bookings & orders');if(!d.requests.length)inbox.insertAdjacentHTML('beforeend','<p>New requests will appear here.</p>');
+ for(const r of d.requests){const row=document.createElement('details');row.innerHTML='<summary>'+safe([r.state,r.date||'Flexible date',r.name,r.service].join(' · '))+'</summary><p>'+safe([r.email,r.location,r.budget,r.message,r.id].join(' · '))+'</p><select>'+['New','Contacted','Confirmed','Declined','Completed','Cancelled'].map(k=>'<option '+(k===r.state?'selected':'')+'>'+k+'</option>').join('')+'</select><button>Update request</button>';row.querySelector('button').onclick=()=>act(async()=>{const j=await deskCall('status',{id:r.id,state:row.querySelector('select').value});return j.email?'Confirmation email — '+j.email:'Request updated'});inbox.append(row)}
+ function form(title,html,submit){const f=document.createElement('form');f.innerHTML=html+'<button class="primary">Save</button>';f.onsubmit=ev=>{ev.preventDefault();act(()=>submit(Object.fromEntries(new FormData(f)),f))};card(title).append(f)}
+ async function act(fn){try{const message=await fn();status(typeof message==='string'?message:'Saved to the studio desk.');await manage()}catch(err){status(err.message,true)}}
+ form('Availability & payments','<label>Closed dates, separated by commas (YYYY-MM-DD)<input name="closed" value="'+safe(d.closed.join(', '))+'"></label><label>Hosted checkout URL for agreed orders<input type="url" name="checkout" placeholder="https://" value="'+safe(d.checkout)+'"></label><p>Only use your own payment provider’s hosted checkout. Confirm receipts with the provider.</p>',x=>deskCall('settings',{...x,closed:x.closed.split(',').map(v=>v.trim()).filter(Boolean)}));
+ form('Create private gallery','<label>Gallery name<input required name="name"></label><label>Client passphrase (12+ characters)<input type="password" minlength="12" required name="password"></label><p>Keep the passphrase and send it privately to your client along with the gallery code.</p>',x=>deskCall('gallery',x));
+ for(const g of d.galleries){const c=card(g.name);c.insertAdjacentHTML('beforeend','<p>Code · '+safe(g.id)+'</p><p>'+g.photos.length+' proofs · Selected frames '+(g.stars.map(x=>g.photos.indexOf(x)+1).join(', ')||'none')+'</p><label>Add private photographs<input type="file" multiple accept="image/jpeg,image/webp,image/png"></label><button>Revoke access</button>');c.querySelector('input').onchange=ev=>act(async()=>{for(const f of ev.target.files)await deskCall('upload/'+g.id,f,true)});c.querySelector('button').onclick=()=>{if(confirm('Revoke this gallery code? This cannot be undone.'))act(()=>deskCall('revoke',{id:g.id}))}}
+ form('Publish a new portfolio project','<label>Project title<input name="title" required></label><label>Category<input name="category" required></label><label>Project story<textarea name="story"></textarea></label><label>Public photographs in gallery order<input name="files" type="file" required multiple accept="image/jpeg,image/webp,image/png"></label>',async(x,f)=>{const images=[];for(const photo of f.elements.files.files)images.push((await api('/api/studio/'+studio+'/upload',photo,true)).url);await deskCall('project',{title:x.title,category:x.category,story:x.story,images})});
+ for(const p of d.projects){const c=card(p.title);const b=document.createElement('button');b.textContent='Unpublish project';b.onclick=()=>act(()=>deskCall('remove',{id:p.id}));c.append(b)}
+ }catch(err){status(err.message,true)}
+}
+document.querySelector('#signout').onclick=async()=>{await fetch('/desk/logout',{method:'POST',headers:{'X-Atelier':'1'}});location.reload()};

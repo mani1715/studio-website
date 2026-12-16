@@ -2,6 +2,19 @@
 
 Metechq is a minimalist, responsive photography portfolio and visual studio website featuring cinematic storytelling, categorized collections, interactive full-frame viewers, an enquiry system, and private studio administration.
 
+## Atelier photography collection
+
+The [Atelier collection](atelier-collection/README.txt) includes ten studio designs, three additional camera previews and a local studio manager. Run it separately from Metechq with Node.js 24.
+
+```sh
+cd atelier-collection
+npm run build
+npm run check
+npm run dev
+```
+
+Open http://127.0.0.1:4183/ for the collection or http://127.0.0.1:4183/admin/ for the manager. Keep the generated owner key private. The root Vercel deployment remains dedicated to Metechq. Atelier uses its own server and persistent storage.
+
 ## 🚀 Deploy to Vercel
 
 This repository is ready for immediate deployment on **Vercel**:

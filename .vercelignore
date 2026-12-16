@@ -7,3 +7,4 @@ verification/
 backups/
 data/*.sqlite*
 data/uploads/
+atelier-collection/
