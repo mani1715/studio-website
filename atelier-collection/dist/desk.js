@@ -10,7 +10,7 @@ async function unlock(){try{return proof(await api('proof'))}catch{}show('<h2>Pr
 const frames=[['camera','The camera'],['lens','Choosing the lens'],['photographer-shooting','On set'],['rear-camera','First review'],['editing-studio','The edit'],['workspace','Finishing touches'],['photographer','Behind the camera'],['wedding','Weddings'],['prewedding','Together'],['portrait','Portraits'],['event','Celebrations'],['product','Still life']];
 function tour(){show('<small>ASTRA / METECHQ / CREATIVE NEST · CONCEPT PHOTOGRAPHY</small><h2>Behind the lens</h2><p>Explore the process and sample work. Scroll through twelve frames.</p><p><a href="/camera/astra/">ASTRA ↗</a> · <a href="/camera/metechq/">Metechq ↗</a> · <a href="/camera/creative-nest/">Creative Nest ↗</a></p>'+frames.map(([file,label],i)=>'<figure><img loading="lazy" alt="'+label+'" src="/camera/'+file+'.jpg"><figcaption>'+String(i+1).padStart(2,'0')+' / '+label+'</figcaption></figure>').join(''))}
 document.querySelectorAll('[data-room]').forEach(b=>b.onclick=b.dataset.room==='tour'?tour:unlock);
-let info;api('visit',{}).catch(()=>{});
+let info;const connected=document.body.hasAttribute('data-connected');if(connected)api('visit',{}).catch(()=>{});
 const work=$('.page-work main');
 function portfolio(projects){if(!work)return;const area=document.createElement('section');area.className='new-work';work.append(area);
 for(const p of projects){const card=document.createElement('article');card.dataset.category=p.category;card.innerHTML='<button><img alt="'+e(p.title)+'" src="'+e(p.images[0])+'"><span>'+e(p.title)+' ↗</span></button>';card.querySelector('button').onclick=()=>show('<h2>'+e(p.title)+'</h2><p>'+e(p.story)+'</p>'+p.images.map((x,i)=>'<img loading="lazy" alt="'+e(p.title)+' — '+(i+1)+'" src="'+e(x)+'">').join(''));area.append(card)}
@@ -29,6 +29,12 @@ function booking(){
  const note=document.createElement('p');note.setAttribute('role','status');form.append(note);
  form.addEventListener('submit',async ev=>{ev.preventDefault();ev.stopImmediatePropagation();button.disabled=true;try{const r=await api('request',{...Object.fromEntries(new FormData(form)),message:form.elements.message.value+(order.hidden?'':' → Quantity '+order.querySelector('input').value+' · '+order.querySelector('input:last-of-type[type=text],label:last-child input').value),consent:true});note.textContent='Received by the studio. Reference '+r.reference+'. Await confirmation before paying.';form.reset();service.onchange();tools.querySelector('select').dispatchEvent(new Event('change'));note.scrollIntoView({block:'center'})}catch(err){note.textContent=err.message}finally{button.disabled=false}},true);
  if(info.checkout){const pay=document.createElement('a');pay.className='world-link';pay.href=info.checkout;pay.textContent='Pay an agreed amount ↗';pay.rel='noopener';pay.target='_blank';form.append(pay)}
+}
+if(!connected){
+ portfolio([]);
+ document.querySelector('[data-room="proof"]')?.remove();
+ document.querySelectorAll('.studio-access a').forEach(a=>{if(a.textContent.includes('Availability'))a.textContent='Preview an enquiry ↗'});
+ return;
 }
 api('info').then(x=>{info=x;portfolio(x.projects);if(form)booking()}).catch(()=>{if(work&&!work.querySelector('.portfolio-switch'))portfolio([])});
 })();

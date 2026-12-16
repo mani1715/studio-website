@@ -6,6 +6,7 @@
     "start": "npm --prefix atelier-collection run dev",
     "build": "npm --prefix atelier-collection run build",
     "test": "npm --prefix atelier-collection run check",
-    "check": "npm --prefix atelier-collection run check"
+    "check": "npm --prefix atelier-collection run check",
+    "build:public": "npm --prefix atelier-collection run build -- --public"
   }
 }

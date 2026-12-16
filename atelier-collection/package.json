@@ -1,1 +1,10 @@
-{"name":"atelier-photography-collection","private":true,"type":"module","scripts":{"build":"node build.mjs","check":"node check.mjs","dev":"node server.mjs"}}
+{
+  "name": "atelier-photography-collection",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs && node shortlist-check.mjs",
+    "dev": "node server.mjs"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "atelier-collection/dist",
+  "buildCommand": "npm run build:public",
+  "outputDirectory": "atelier-collection/public-catalogue",
   "trailingSlash": true,
   "headers": [
     {
